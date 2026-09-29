@@ -84,5 +84,15 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/projects/modelhome",
+      "destination": "https://modelhome-portfolio-demo.vercel.app/projects/modelhome"
+    },
+    {
+      "source": "/projects/modelhome/:path*",
+      "destination": "https://modelhome-portfolio-demo.vercel.app/projects/modelhome/:path*"
+    }
   ]
 }
