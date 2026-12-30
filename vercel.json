@@ -99,6 +99,10 @@
       "destination": "https://daybreak-first-flight.vercel.app/daybreak"
     },
     {
+      "source": "/daybreak/",
+      "destination": "https://daybreak-first-flight.vercel.app/daybreak"
+    },
+    {
       "source": "/daybreak/:path*",
       "destination": "https://daybreak-first-flight.vercel.app/daybreak/:path*"
     }
