@@ -93,6 +93,18 @@
     {
       "source": "/projects/modelhome/:path*",
       "destination": "https://modelhome-portfolio-demo.vercel.app/projects/modelhome/:path*"
+    },
+    {
+      "source": "/daybreak",
+      "destination": "https://daybreak-first-flight.vercel.app/daybreak"
+    },
+    {
+      "source": "/daybreak/",
+      "destination": "https://daybreak-first-flight.vercel.app/daybreak"
+    },
+    {
+      "source": "/daybreak/:path*",
+      "destination": "https://daybreak-first-flight.vercel.app/daybreak/:path*"
     }
   ]
 }
